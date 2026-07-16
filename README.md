@@ -29,7 +29,7 @@ adahint/
 │   └── db.py                   # psycopg2 connection helpers + GUC SET/RESET helpers
 │
 ├── main_scripts/               # End-to-end pipeline (run in numbered order)
-│   ├── 1_generate_queries.py           # TPC-H query pool generation (via SynQL)
+│   ├── 1_generate_queries.py           # TPC-H query pool generation
 │   ├── 1_generate_imdbqueries.py       # IMDb query pool generation
 │   ├── 1_generate_compleximdbqueries.py
 │   ├── 2_execute_queries.py            # Execute TPC-H queries, record runtimes
@@ -210,9 +210,9 @@ All experiments were run on an M1 MacBook Air (2020), 8 GB RAM, CPU only
 | TPC-H (SF 1) | ~1 GB | 5,000 | 50 | ~2.75 days |
 | IMDb | ~7.2 GB | 5,000 | 50 | ~8 days |
 
-TPC-H queries were generated with
-[SynQL](https://arxiv.org/abs/2604.08021). The IMDb query pool follows the
-augmented corpus of Marcus et al. (Bao, SIGMOD 2021).
+TPC-H queries were generated with SynQL (citation omitted for double-blind
+review). The IMDb query pool follows the augmented corpus of Marcus et al.
+(Bao, SIGMOD 2021).
 
 ---
 
